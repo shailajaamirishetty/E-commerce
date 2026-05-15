@@ -13,9 +13,6 @@ The project allows users to browse products, add items to cart, and manage order
 
 ## Technologies Used
 - Python
-- SQLite / MySQL
-- Tkinter / Flask (edit based on your project)
-- HTML/CSS (if web project)
 
 ##  Project Structure
 ecommerce-project/
